@@ -1,0 +1,32 @@
+{
+  "name": "calc-akademi",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "verify-lessons": "tsx scripts/verify-lessons.ts"
+  },
+  "dependencies": {
+    "hyperformula": "3.5.0",
+    "lucide-react": "^1.96.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-markdown": "^10.1.0",
+    "react-router-dom": "^7.18.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.6",
+    "vitest": "^4.1.4"
+  }
+}
